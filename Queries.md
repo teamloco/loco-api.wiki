@@ -10,7 +10,8 @@ Briefly, subs are simply the acronym specifying the transit authority providing 
 ### Stops
 Stops are referenced by stop_id.
 
-#### Get all stops: /loco/stops?sub=<sub>
-Retrieves all stops for a given transit authority 
+#### Get all stops: /loco/stops?sub=\<sub\>
+* Retrieves all stops for a given transit authority 
+
 
 #### Get a stop's name by stop_id 
